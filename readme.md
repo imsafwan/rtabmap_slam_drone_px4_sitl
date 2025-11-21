@@ -2,6 +2,25 @@
 
 # Visual SLAM with Drone (Gazebo + MAVSDK)
 
+<div align="center">
+  <img src="src/3d_map.png" alt="GPS Nav" width="500"/>
+  <br>
+</div> 
+
+
+
+
+
+ 
+
+<p align="center">
+  <a href="https://youtu.be/eu03NUU_ypk">
+    <img src="https://youtu.be/eu03NUU_ypk/0.jpg" alt="YouTube Video" width="480"/>
+  </a>
+</p>
+
+
+
 This repository provides a minimal and functional setup to run visual SLAM with a PX4-controlled drone in Gazebo, using MAVSDK for teleoperation and ROS 2 for SLAM (RTAB-Map).
 
 Contents:
