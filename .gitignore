@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.vscode/
+.idea/
+*.log
+# OS
+.DS_Store
+
+# Gazebo / PX4
+*.sdf
+*.db
+*.db-journal
+*.xacro
+*.mavlink
+
+# Editor temporary files
+*~
