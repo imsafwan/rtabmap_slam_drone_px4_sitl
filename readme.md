@@ -10,12 +10,13 @@
 
 
 
-
+### Watch Video:
  
 
 <p align="center">
-  <a href="https://youtu.be/eu03NUU_ypk">
-    <img src="https://youtu.be/eu03NUU_ypk/0.jpg" alt="YouTube Video" width="480"/>
+  <a href="https://youtu.be/eu03NUU_ypk" target="_blank">
+    <img src="https://img.youtube.com/vi/eu03NUU_ypk/hqdefault.jpg" 
+         alt="YouTube Video" width="480"/>
   </a>
 </p>
 
